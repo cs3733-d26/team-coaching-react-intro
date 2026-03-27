@@ -40,7 +40,7 @@ Create a `components` folder and create the following files within it
 
 Add the following code to `App.tsx`.
 
-```ts
+```tsx
 import { SimpleComponentDemo } from "./components/simple-component";
 // import {} from "./components/counter-demo";
 // import  from "./components/todo-app-demo";
@@ -62,7 +62,7 @@ export default function App() {
 
 We will start by looking at a very simple react component. Add this code to `simple-component.tsx`. Read through the code and then try running it on your machine using `npm run dev`. This will help you understand some of the basics of react components that you will need to follow the demo in class.
 
-```ts
+```tsx
 /* Demo of a simple React component with and without props. */
 
 import type { ReactNode } from "react";
@@ -113,7 +113,7 @@ export function SimpleComponentDemo() {
 
 Next we will make a very simple counter. Add this code to `counter-demo.tsx`.
 
-```ts
+```tsx
 import { useState } from "react";
 
 export function CounterDemo() {
@@ -130,7 +130,7 @@ export function CounterDemo() {
 
 Last, we will take what we just learned to make a simple todo program. Add this code to `todo-app-demo.tsx`.
 
-```ts
+```tsx
 import { useState } from "react";
 
 export default function TodoDemo() {
